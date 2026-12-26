@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+Indian Currency.v1i.yolov11/
+fake_note_dataset/
+real_fake_processed/
+class_previews/
+test_image/
+dataset_preview.jpg
+label_preview.jpg
